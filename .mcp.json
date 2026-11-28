@@ -16,6 +16,15 @@
         "--mcp",
         "--no-telemetry"
       ]
+    },
+    "rea": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "rea-agents@6.10.1",
+        "mcp"
+      ]
     }
   }
 }
