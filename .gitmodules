@@ -1,0 +1,3 @@
+[submodule "references/awesome-civil-engineering"]
+	path = references/awesome-civil-engineering
+	url = https://github.com/QuantumNovice/awesome-civil-engineering.git
