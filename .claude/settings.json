@@ -23,13 +23,20 @@
         "source": "github",
         "repo": "thedotmack/claude-mem"
       }
+    },
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
+      }
     }
   },
   "enabledPlugins": {
     "superpowers@superpowers-marketplace": true,
     "ponytail@ponytail": true,
     "agent-skills@addy-agent-skills": true,
-    "claude-mem@thedotmack": true
+    "claude-mem@thedotmack": true,
+    "ecc@ecc": true
   },
   "hooks": {
     "SessionStart": [
