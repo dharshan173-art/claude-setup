@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "repository": {
     "type": "git",
@@ -19,5 +21,9 @@
   "homepage": "https://github.com/dharshan173-art/claude-setup#readme",
   "dependencies": {
     "three": "^0.187.0"
-  }
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "type": "module"
 }
