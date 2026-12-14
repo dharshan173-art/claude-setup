@@ -1,0 +1,2558 @@
+{
+  "title": "Awesome Civil Engineering",
+  "description": "Engineering discipline that deals with the design, construction, and maintenance of the physical and naturally built environment, including roads, bridges, buildings, dams, tunnels, pipelines, water supply, and sewerage systems.",
+  "sections": [
+    {
+      "title": "Reporting & Documentation",
+      "items": [
+        {
+          "name": "Microsoft Word",
+          "url": "https://www.microsoft.com/microsoft-365/word",
+          "description": "Word processing and report production."
+        },
+        {
+          "name": "LaTeX",
+          "url": "https://www.latex-project.org/",
+          "description": "Typesetting system widely used for technical reports, standards, and academic papers."
+        },
+        {
+          "name": "Foxit PDF Editor",
+          "url": "https://www.foxit.com/pdf-editor/",
+          "description": "PDF editing software formerly associated with PhantomPDF."
+        },
+        {
+          "name": "Bluebeam Revu",
+          "url": "https://www.bluebeam.com/revu/",
+          "description": "PDF markup, review, and construction document collaboration."
+        },
+        {
+          "name": "Newforma Project Center",
+          "url": "https://www.newforma.com/project-information-management/",
+          "description": "Project information management for AEC teams."
+        },
+        {
+          "name": "Autodesk BIM 360",
+          "url": "https://www.autodesk.com/bim-360/",
+          "description": "Legacy Autodesk construction management platform, now within Autodesk Construction Cloud."
+        },
+        {
+          "name": "Autodesk Construction Cloud",
+          "url": "https://construction.autodesk.com/",
+          "description": "Cloud platform for design collaboration, model coordination, build workflows, and operations handover."
+        },
+        {
+          "name": "Trimble Connect",
+          "url": "https://www.trimble.com/en/products/trimble-connect",
+          "description": "Common data environment for BIM and construction collaboration."
+        },
+        {
+          "name": "Typst",
+          "url": "https://typst.app/docs/",
+          "description": "Open-source markup-based typesetting system for fast, reproducible technical reports with equations, references, and templates."
+        }
+      ]
+    },
+    {
+      "title": "Water Resources & Drainage",
+      "items": [
+        {
+          "name": "EPA SWMM",
+          "url": "https://www.epa.gov/water-research/storm-water-management-model-swmm",
+          "description": "Urban drainage modeling software developed by the Environmental Protection Agency."
+        },
+        {
+          "name": "HEC-RAS",
+          "url": "https://www.hec.usace.army.mil/software/hec-ras/",
+          "description": "River hydraulic modeling software developed by the US Army Corps of Engineers."
+        },
+        {
+          "name": "WaterGEMS",
+          "url": "https://www.bentley.com/software/openflows-watergems/",
+          "description": "Hydraulic and water quality modeling software for water distribution systems."
+        },
+        {
+          "name": "EPANET",
+          "url": "https://www.epa.gov/water-research/epanet",
+          "description": "Open-source software for analysis of water distribution systems."
+        },
+        {
+          "name": "TUFLOW",
+          "url": "https://www.tuflow.com/",
+          "description": "Hydrodynamic and hydraulic modeling software for floodplain management."
+        },
+        {
+          "name": "HydroCAD",
+          "url": "https://www.hydrocad.net/",
+          "description": "Stormwater management and hydraulic modeling software."
+        },
+        {
+          "name": "XP-SWMM",
+          "url": "https://www.autodesk.com/products/xpswmm/overview",
+          "description": "Urban drainage and stormwater modeling software."
+        },
+        {
+          "name": "HEC-HMS",
+          "url": "https://www.hec.usace.army.mil/software/hec-hms/",
+          "description": "Hydrologic modeling software developed by the US Army Corps of Engineers."
+        },
+        {
+          "name": "MIKE FLOOD",
+          "url": "https://www.dhigroup.com/technologies/mikepoweredbydhi",
+          "description": "Flood modeling software by DHI."
+        },
+        {
+          "name": "InfoWorks ICM",
+          "url": "https://www.autodesk.com/products/infoworks-icm/overview",
+          "description": "Integrated catchment modeling for drainage, sewer, and flood networks."
+        },
+        {
+          "name": "PCSWMM",
+          "url": "https://www.pcswmm.com/",
+          "description": "Stormwater, wastewater, and watershed modeling software."
+        },
+        {
+          "name": "ICPR",
+          "url": "https://streamline.tech/stormwise",
+          "description": "Hydraulic and groundwater modeling software by Streamline Technologies."
+        },
+        {
+          "name": "InfoWater Pro",
+          "url": "https://www.autodesk.com/products/infowater-pro/overview",
+          "description": "Water distribution modeling in an ArcGIS-based interface."
+        },
+        {
+          "name": "CE-QUAL-W2",
+          "url": "http://www.ce.pdx.edu/w2/",
+          "description": "2D water quality and hydrodynamic modeling for rivers, estuaries, lakes, reservoirs, and river basin systems."
+        },
+        {
+          "name": "OpenFlows SewerGEMS",
+          "url": "https://www.bentley.com/software/openflows-sewergems/",
+          "description": "Sanitary and combined sewer modeling."
+        },
+        {
+          "name": "OpenFlows Flood",
+          "url": "https://www.bentley.com/software/openflows-flood/",
+          "description": "Flood modeling for coastal, riverine, and urban systems."
+        },
+        {
+          "name": "Flood Modeller",
+          "url": "https://www.floodmodeller.com/",
+          "description": "1D/2D hydraulic modeling for rivers, floodplains, and drainage."
+        },
+        {
+          "name": "MODFLOW 6",
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/modflow-and-related-programs",
+          "description": "USGS open-source modular hydrologic model for groundwater flow and groundwater/surface-water interactions."
+        },
+        {
+          "name": "Canal Design",
+          "url": "https://github.com/QuantumNovice/Canal-Design",
+          "description": "Android app for designing smooth lined concrete canals."
+        },
+        {
+          "name": "Design Unlined Canal",
+          "url": "https://github.com/QuantumNovice/Design-Unlined-Canal",
+          "description": "Unlined canal design using Kennedy's silt theory."
+        },
+        {
+          "name": "Delft3D FM",
+          "url": "https://oss.deltares.nl/web/delft3dfm",
+          "description": "Deltares open-source suite for 1D/2D/3D hydrodynamics, sediment transport, morphology, waves, and water quality."
+        },
+        {
+          "name": "TELEMAC-MASCARET",
+          "url": "https://www.opentelemac.org/",
+          "description": "Open-source suite for free-surface flow, sediment transport, waves, and water quality in rivers, estuaries, and coasts."
+        },
+        {
+          "name": "ANUGA",
+          "url": "https://github.com/anuga-community/anuga_core",
+          "description": "Open-source shallow-water solver for flood, tsunami, and storm-surge inundation modeling with a Python interface."
+        },
+        {
+          "name": "iRIC",
+          "url": "https://i-ric.org/en/",
+          "description": "Free river flow and riverbed variation simulation platform bundling multiple 2D hydraulic solvers."
+        },
+        {
+          "name": "HY-8",
+          "url": "https://www.fhwa.dot.gov/engineering/hydraulics/software/hy8/",
+          "description": "FHWA culvert hydraulic analysis and design program."
+        },
+        {
+          "name": "WMS",
+          "url": "https://aquaveo.com/software/wms/introduction",
+          "description": "Watershed delineation and hydrologic modeling interface."
+        },
+        {
+          "name": "SMS",
+          "url": "https://aquaveo.com/software/sms/introduction",
+          "description": "Surface-water modeling system for 1D and 2D hydraulics."
+        },
+        {
+          "name": "GMS",
+          "url": "https://aquaveo.com/software/gms/introduction",
+          "description": "Groundwater modeling interface for MODFLOW and related models."
+        },
+        {
+          "name": "MIKE+",
+          "url": "https://www.dhigroup.com/technologies/mikepoweredbydhi/mikeplus",
+          "description": "Integrated modeling of water distribution, sewer, and river networks."
+        },
+        {
+          "name": "HEC-ResSim",
+          "url": "https://www.hec.usace.army.mil/software/hec-ressim/",
+          "description": "USACE reservoir operations simulation."
+        },
+        {
+          "name": "OpenFLUME",
+          "url": "https://github.com/OpenFLUME/OpenFLUME",
+          "description": "Open-source pipe network solver for steady and transient hydraulics with pumps, valves, and tanks, usable in the browser or from Python."
+        },
+        {
+          "name": "Fluid Network Studio",
+          "url": "https://www.fluidnetworkstudio.com",
+          "description": "Browser-based pipe network solver for water, gas and heat transfer, free for liquid networks up to 50 elements, with 31 public verification cases."
+        }
+      ]
+    },
+    {
+      "title": "Structural Analysis & Design Software",
+      "items": [
+        {
+          "name": "SAP2000",
+          "url": "https://www.csiamerica.com/products/sap2000",
+          "description": "General-purpose structural analysis and design by Computers and Structures, Inc."
+        },
+        {
+          "name": "ETABS",
+          "url": "https://www.csiamerica.com/products/etabs",
+          "description": "Building analysis and design by Computers and Structures, Inc."
+        },
+        {
+          "name": "Tekla Structural Designer",
+          "url": "https://www.tekla.com/products/tekla-structural-designer",
+          "description": "Structural analysis and design for buildings."
+        },
+        {
+          "name": "Autodesk Robot Structural Analysis Professional",
+          "url": "https://www.autodesk.com/products/robot-structural-analysis/overview",
+          "description": "Structural analysis and simulation software."
+        },
+        {
+          "name": "PROKON",
+          "url": "https://www.prokon.com/",
+          "description": "Structural analysis and design suite."
+        },
+        {
+          "name": "Tekla Structures",
+          "url": "https://www.tekla.com/products/tekla-structures",
+          "description": "Constructible BIM for steel and concrete detailing."
+        },
+        {
+          "name": "midas Civil",
+          "url": "https://www.midasoft.com/bridge-library/civil",
+          "description": "Bridge and civil structural analysis software."
+        },
+        {
+          "name": "SCIA Engineer",
+          "url": "https://www.scia.net/en/scia-engineer",
+          "description": "Structural analysis and design software."
+        },
+        {
+          "name": "RAM Structural System",
+          "url": "https://www.bentley.com/software/ram-structural-system/",
+          "description": "Building analysis and design by Bentley Systems."
+        },
+        {
+          "name": "STAAD.Pro",
+          "url": "https://www.bentley.com/software/staad/",
+          "description": "Structural analysis and design software."
+        },
+        {
+          "name": "RISA-3D",
+          "url": "https://risa.com/products/risa-3d",
+          "description": "3D structural analysis software for buildings and bridges."
+        },
+        {
+          "name": "Dlubal RFEM",
+          "url": "https://www.dlubal.com/en/products/rfem-fea-software/what-is-rfem",
+          "description": "3D finite element analysis software for structural analysis and design."
+        },
+        {
+          "name": "SpaceGASS",
+          "url": "https://spacegass.com/",
+          "description": "3D analysis and design for beams, trusses, frames, buildings, towers, tanks, cable structures, and bridges."
+        },
+        {
+          "name": "SkyCiv Structural 3D",
+          "url": "https://skyciv.com/structural-software/s3d-structural-analysis-software/",
+          "description": "Cloud structural analysis and design software."
+        },
+        {
+          "name": "SOFiSTiK",
+          "url": "https://www.sofistik.com/",
+          "description": "Analysis, design, and BIM-integrated workflows for buildings, bridges, and infrastructure."
+        },
+        {
+          "name": "IDEA StatiCa",
+          "url": "https://www.ideastatica.com/",
+          "description": "Steel, concrete, and connection design and code checking."
+        },
+        {
+          "name": "StruSoft FEM-Design",
+          "url": "https://strusoft.com/software/fem-design/",
+          "description": "3D finite element structural analysis and design."
+        },
+        {
+          "name": "CalculiX",
+          "url": "https://www.calculix.de/",
+          "description": "Free finite element package for linear and nonlinear structural, dynamic, and thermal analysis with Abaqus-compatible input."
+        },
+        {
+          "name": "ACI One-Way Beam Design",
+          "url": "https://github.com/QuantumNovice/ACI-One-Way-Beam_Design",
+          "description": "Windows tool for designing reinforced concrete one-way beams to ACI provisions."
+        },
+        {
+          "name": "CSiBridge",
+          "url": "https://www.csiamerica.com/products/csibridge",
+          "description": "Bridge modeling, analysis, staged construction, and design by Computers and Structures, Inc."
+        },
+        {
+          "name": "SAFE",
+          "url": "https://www.csiamerica.com/products/safe",
+          "description": "Analysis and design of concrete floor slabs, mats, and foundation systems by Computers and Structures, Inc."
+        },
+        {
+          "name": "Dlubal RSTAB",
+          "url": "https://www.dlubal.com/en/products/rstab-frame-and-truss-structures/rstab-9/what-is-rstab",
+          "description": "3D frame and truss analysis and design for beam structures."
+        },
+        {
+          "name": "ProtaStructure",
+          "url": "https://www.protasoftware.com/products/protastructure",
+          "description": "Multi-material building analysis, design, and detailing with BIM integration."
+        },
+        {
+          "name": "Oasys GSA",
+          "url": "https://www.oasys-software.com/products/structural-software/gsa/",
+          "description": "Structural analysis and design for buildings, bridges, tensile structures, and form-finding."
+        },
+        {
+          "name": "LUSAS",
+          "url": "https://www.lusas.com/",
+          "description": "Finite element analysis for bridges, civil structures, and nonlinear, dynamic, and staged construction problems."
+        },
+        {
+          "name": "Strand7",
+          "url": "https://www.strand7.com/",
+          "description": "General-purpose finite element analysis for structural, dynamic, and heat transfer problems."
+        },
+        {
+          "name": "Karamba3D",
+          "url": "https://karamba3d.com/",
+          "description": "Parametric structural finite element analysis inside Rhino and Grasshopper."
+        },
+        {
+          "name": "Response-2000",
+          "url": "https://www.hadrianworks.com/",
+          "description": "Free sectional analysis of reinforced concrete members using the modified compression field theory."
+        },
+        {
+          "name": "StructurePoint",
+          "url": "https://structurepoint.org/",
+          "description": "spColumn, spSlab, spMats, and other reinforced concrete design programs."
+        },
+        {
+          "name": "ADAPT-Builder",
+          "url": "https://risa.com/products/adapt-builder",
+          "description": "Post-tensioned and reinforced concrete floor and foundation design."
+        },
+        {
+          "name": "RAM Concept",
+          "url": "https://www.bentley.com/products/ram-concept/",
+          "description": "Reinforced and post-tensioned concrete slab and mat design."
+        },
+        {
+          "name": "ENERCALC",
+          "url": "https://enercalc.com/",
+          "description": "Structural design calculations for beams, columns, footings, and walls."
+        },
+        {
+          "name": "SeismoStruct",
+          "url": "https://seismosoft.com/products/seismostruct/",
+          "description": "Nonlinear static and dynamic analysis of frames under seismic loading."
+        },
+        {
+          "name": "PERFORM-3D",
+          "url": "https://www.csiamerica.com/products/perform3d",
+          "description": "Nonlinear performance-based seismic analysis of structures."
+        },
+        {
+          "name": "LARSA 4D",
+          "url": "https://www.larsa4d.com/",
+          "description": "Bridge analysis and design with staged construction."
+        }
+      ]
+    },
+    {
+      "title": "Structural Simulation Software",
+      "items": [
+        {
+          "name": "AgentFEM",
+          "url": "https://github.com/haoming-luo/agentfem",
+          "description": "Open-source FEniCSx-based finite-element workflows for solid mechanics, thermoelasticity, and vibration, with Python models, command-line runs, and result verification."
+        },
+        {
+          "name": "Ansys",
+          "url": "https://www.ansys.com/",
+          "description": "Multiphysics simulation software."
+        },
+        {
+          "name": "Abaqus",
+          "url": "https://www.3ds.com/products/simulia/abaqus",
+          "description": "Finite element analysis software."
+        },
+        {
+          "name": "LS-DYNA",
+          "url": "https://www.ansys.com/products/structures/ansys-ls-dyna",
+          "description": "Dynamic and nonlinear simulation software."
+        },
+        {
+          "name": "midas",
+          "url": "https://www.midasoft.com/",
+          "description": "Structural analysis and design software."
+        },
+        {
+          "name": "ArchCalc",
+          "url": "http://www.archcalc.com/",
+          "description": "Online structural analysis calculator for architects, engineers, and construction professionals."
+        },
+        {
+          "name": "OpenSees",
+          "url": "https://opensees.berkeley.edu/",
+          "description": "Open-source framework for nonlinear structural and geotechnical simulation."
+        },
+        {
+          "name": "Code_Aster",
+          "url": "https://code-aster.org/",
+          "description": "Open-source finite element solver for structural mechanics, nonlinear analysis, thermomechanics, and coupled problems."
+        },
+        {
+          "name": "Kratos Multiphysics",
+          "url": "https://github.com/KratosMultiphysics/Kratos",
+          "description": "Open-source C++/Python framework for parallel multiphysics simulation, including structural, fluid, geomechanics, and DEM applications."
+        },
+        {
+          "name": "FEniCSx",
+          "url": "https://fenicsproject.org/",
+          "description": "Open-source computing platform for solving partial differential equations with the finite element method."
+        },
+        {
+          "name": "OpenFOAM",
+          "url": "https://www.openfoam.com/",
+          "description": "Open-source CFD toolbox used for wind engineering, hydraulic structures, and ventilation studies."
+        },
+        {
+          "name": "Engineering on Web FEA",
+          "url": "https://engineeringonweb.com/fea/?lang=en",
+          "description": "Free browser-based finite element solver for 2D and 3D structural, thermal, fluid, and electromagnetic problems, with WebGPU acceleration and no installation."
+        },
+        {
+          "name": "DIANA FEA",
+          "url": "https://dianafea.com/",
+          "description": "Finite element analysis for concrete, masonry, soil, and dams."
+        },
+        {
+          "name": "ATENA",
+          "url": "https://www.cervenkaconsulting.com/products/atena/",
+          "description": "Nonlinear finite element analysis of reinforced concrete."
+        }
+      ]
+    },
+    {
+      "title": "Geotechnical Engineering",
+      "items": [
+        {
+          "name": "LPile",
+          "url": "https://www.ensoftinc.com/products/lpile/",
+          "description": "Program for analyzing laterally loaded piles using p-y methods."
+        },
+        {
+          "name": "PLAXIS",
+          "url": "https://www.bentley.com/products/plaxis-2d/",
+          "description": "Geotechnical finite element analysis software."
+        },
+        {
+          "name": "FLAC",
+          "url": "https://www.itascacg.com/software/flac2d",
+          "description": "Fast Lagrangian Analysis of Continua."
+        },
+        {
+          "name": "GeoStudio 2D",
+          "url": "https://www.seequent.com/products-solutions/geostudio-2d/",
+          "description": "Geotechnical analysis software including SLOPE/W for slope stability, SEEP/W for groundwater flow, and SIGMA/W for stress-deformation analysis."
+        },
+        {
+          "name": "FLOW-3D",
+          "url": "https://www.flow3d.com/",
+          "description": "CFD software used for hydraulic and hydro-geological modeling."
+        },
+        {
+          "name": "GeoStudio",
+          "url": "https://www.seequent.com/products-solutions/geostudio/",
+          "description": "Geotechnical modeling suite."
+        },
+        {
+          "name": "gINT",
+          "url": "https://www.bentley.com/en/products/gint/",
+          "description": "Geotechnical information management software."
+        },
+        {
+          "name": "TALREN",
+          "url": "https://terrasol.setec.fr/logiciels/talren/",
+          "description": "Slope stability and retaining structure analysis software."
+        },
+        {
+          "name": "SoilVision Systems",
+          "url": "https://soilvision.com/",
+          "description": "Soil mechanics and geotechnical modeling software."
+        },
+        {
+          "name": "UDEC",
+          "url": "https://www.itascacg.com/software/new-in-udec-7-0",
+          "description": "Discrete Element Method program used for rock mechanics and unreinforced masonry analysis."
+        },
+        {
+          "name": "Carlson Geotech",
+          "url": "https://www.carlsones.com/product/carlson-geotech/",
+          "description": "Borehole, strata, and geotechnical CAD workflows."
+        },
+        {
+          "name": "Settle3",
+          "url": "https://www.rocscience.com/software/settle3",
+          "description": "3D settlement and consolidation analysis."
+        },
+        {
+          "name": "RS2",
+          "url": "https://www.rocscience.com/software/rs2",
+          "description": "2D finite element analysis for excavation, slope, and support systems."
+        },
+        {
+          "name": "RS3",
+          "url": "https://www.rocscience.com/software/rs3",
+          "description": "3D finite element analysis for geotechnical engineering."
+        },
+        {
+          "name": "OpenGeoSys",
+          "url": "https://www.opengeosys.org/stable/",
+          "description": "Open-source multiphysics simulator for thermo-hydro-mechanical-chemical processes in porous and fractured media."
+        },
+        {
+          "name": "Original Cam Clay Yield Surface",
+          "url": "https://quantumnovice.github.io/Original-Cam-Clay-Yield-Surface/",
+          "description": "Interactive browser visualization of the Original Cam Clay yield surface."
+        },
+        {
+          "name": "Slide2",
+          "url": "https://www.rocscience.com/software/slide2",
+          "description": "2D limit equilibrium slope stability analysis for soil and rock slopes, embankments, and retaining walls."
+        },
+        {
+          "name": "GEO5",
+          "url": "https://www.finesoftware.eu/geotechnical-software/",
+          "description": "Suite of geotechnical programs for foundations, retaining walls, slopes, piles, excavations, and tunnels."
+        },
+        {
+          "name": "Leapfrog Works",
+          "url": "https://www.seequent.com/products-solutions/leapfrog-works/",
+          "description": "3D geological modeling of ground conditions for civil and infrastructure projects."
+        },
+        {
+          "name": "X Slope",
+          "url": "https://github.com/njones61/xslope",
+          "description": "Open-source python package for seepage and slope stability analysis"
+        },
+        {
+          "name": "DEEPSOIL",
+          "url": "https://deepsoil.cee.illinois.edu/",
+          "description": "1D site response analysis in the time and frequency domains."
+        },
+        {
+          "name": "OPTUM G2/G3",
+          "url": "https://optumce.com/",
+          "description": "Geotechnical finite element and limit analysis in 2D and 3D."
+        },
+        {
+          "name": "ZSoil",
+          "url": "https://www.zsoil.com/",
+          "description": "Finite element analysis for soil-structure interaction."
+        },
+        {
+          "name": "WALLAP",
+          "url": "https://www.geosolve.co.uk/wallap1.htm",
+          "description": "Retaining wall and embedded wall analysis."
+        },
+        {
+          "name": "DeepEX",
+          "url": "https://www.deepexcavation.com/",
+          "description": "Deep excavation and shoring wall design."
+        },
+        {
+          "name": "GROUP",
+          "url": "https://www.ensoftinc.com/products/group/",
+          "description": "Analysis of pile groups under axial and lateral loads."
+        },
+        {
+          "name": "SHAFT",
+          "url": "https://www.ensoftinc.com/products/shaft/",
+          "description": "Axial capacity and settlement of drilled shafts and piles."
+        },
+        {
+          "name": "Dips",
+          "url": "https://www.rocscience.com/software/dips",
+          "description": "Stereonet analysis of rock discontinuity orientations."
+        },
+        {
+          "name": "UnWedge",
+          "url": "https://www.rocscience.com/software/unwedge",
+          "description": "Stability of wedges around underground excavations."
+        },
+        {
+          "name": "RocSlope2",
+          "url": "https://www.rocscience.com/software/rocslope2",
+          "description": "Planar and wedge stability analysis of rock slopes."
+        }
+      ]
+    },
+    {
+      "title": "Transportation Engineering",
+      "items": [
+        {
+          "name": "Synchro",
+          "url": "https://www.trafficware.com/synchro-studio/",
+          "description": "Traffic signal timing and analysis software."
+        },
+        {
+          "name": "PTV Vissim",
+          "url": "https://www.ptvgroup.com/en/products/ptv-vissim",
+          "description": "Microscopic multimodal traffic simulation software."
+        },
+        {
+          "name": "Aimsun Next",
+          "url": "https://www.aimsun.com/aimsun-next-transport-modelling-software/",
+          "description": "Microscopic and mesoscopic traffic simulation software."
+        },
+        {
+          "name": "TransModeler",
+          "url": "https://www.caliper.com/transmodeler/",
+          "description": "Traffic simulation software."
+        },
+        {
+          "name": "Paramics",
+          "url": "https://www.paramics.co.uk/",
+          "description": "Microscopic traffic simulation software."
+        },
+        {
+          "name": "Highway Capacity Software",
+          "url": "https://mctrans.ce.ufl.edu/highway-capacity-software-hcs/",
+          "description": "Highway Capacity Manual analysis software."
+        },
+        {
+          "name": "CORSIM",
+          "url": "https://mctrans.ce.ufl.edu/tsis-corsim/",
+          "description": "Traffic simulation software."
+        },
+        {
+          "name": "SIDRA INTERSECTION",
+          "url": "https://www.sidrasolutions.com/software/sidra-intersection",
+          "description": "Intersection capacity and level-of-service analysis software."
+        },
+        {
+          "name": "PTV Vistro",
+          "url": "https://www.ptvgroup.com/en/products/traffic-engineering-software-ptv-vistro",
+          "description": "Traffic engineering and analysis software."
+        },
+        {
+          "name": "TransCAD",
+          "url": "https://www.caliper.com/tcovu.htm",
+          "description": "GIS-based transportation planning and modeling software."
+        },
+        {
+          "name": "GuideSign",
+          "url": "https://www.transoftsolutions.com/signage/guidesign/",
+          "description": "CAD software for designing roadway and highway signs."
+        },
+        {
+          "name": "AutoTurn",
+          "url": "https://www.transoftsolutions.com/vehicle-swept-path/autoturn/",
+          "description": "Vehicle swept path analysis and turning simulation."
+        },
+        {
+          "name": "OpenRoads Designer",
+          "url": "https://www.bentley.com/software/openroads-designer/",
+          "description": "Roadway design, modeling, and documentation software."
+        },
+        {
+          "name": "MX Roads",
+          "url": "https://communities.bentley.com/products/road___site_design/w/road_and_site_design__wiki/7147/steps-to-download-the-software-bentley-mx-v8i-from-select-server-tn",
+          "description": "Legacy string-based road design tool."
+        },
+        {
+          "name": "Carlson Civil",
+          "url": "https://www.carlsones.com/product/carlson-civil/",
+          "description": "CAD-based design software for highways and land development."
+        },
+        {
+          "name": "RoadEng Civil Engineer",
+          "url": "https://www.softree.com/",
+          "description": "Geometric road and site design for rural roads, highways, access roads, pipelines, culverts, and earthwork."
+        },
+        {
+          "name": "Eclipse SUMO",
+          "url": "https://eclipse.dev/sumo/",
+          "description": "Open-source microscopic and multimodal traffic simulation."
+        },
+        {
+          "name": "MATSim",
+          "url": "https://www.matsim.org/",
+          "description": "Open-source agent-based transport simulation framework."
+        },
+        {
+          "name": "OpenTripPlanner",
+          "url": "https://www.opentripplanner.org/",
+          "description": "Open-source multimodal trip planning and network analysis."
+        },
+        {
+          "name": "OSMnx",
+          "url": "https://osmnx.readthedocs.io/",
+          "description": "Python package for downloading, modeling, analyzing, and visualizing street networks from OpenStreetMap."
+        },
+        {
+          "name": "CityFlow",
+          "url": "https://cityflow-project.github.io/",
+          "description": "Open-source large-scale urban traffic simulator with a Python interface for traffic control and transportation research."
+        },
+        {
+          "name": "12d Model",
+          "url": "https://www.12d.com/",
+          "description": "Civil and surveying software for road design, drainage, earthworks, and terrain modeling."
+        },
+        {
+          "name": "PTV Visum",
+          "url": "https://www.ptvgroup.com/en/products/ptv-visum",
+          "description": "Macroscopic travel demand modeling and network analysis."
+        },
+        {
+          "name": "Bentley OpenPaths",
+          "url": "https://www.bentley.com/products/openpaths/",
+          "description": "Transportation planning and travel demand modeling, formerly Cube and Emme."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Pavement Design",
+          "items": [
+            {
+              "name": "AASHTOWare Pavement ME Design",
+              "url": "https://me-design.com/",
+              "description": "Mechanistic-empirical design of flexible and rigid pavements."
+            },
+            {
+              "name": "PaveXpress",
+              "url": "https://www.pavexpress.com/",
+              "description": "Free web tool for AASHTO 93 flexible and rigid pavement design."
+            },
+            {
+              "name": "HDM-4",
+              "url": "https://www.hdmglobal.com/",
+              "description": "Highway development and management for road investment analysis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Environmental Engineering",
+      "items": [
+        {
+          "name": "StormCAD",
+          "url": "https://www.bentley.com/software/openflows-stormcad/",
+          "description": "Design and analysis of stormwater conveyance systems."
+        },
+        {
+          "name": "AQUATOX",
+          "url": "https://www.epa.gov/hydrowq/aquatox",
+          "description": "EPA model for ecological effects of pollutants and other stressors on aquatic ecosystems."
+        },
+        {
+          "name": "SRH-2D",
+          "url": "https://www.usbr.gov/tsc/techreferences/computer%20software/models/srh2d/index.html",
+          "description": "Two-dimensional Sedimentation and River Hydraulics solver."
+        },
+        {
+          "name": "AERMOD",
+          "url": "https://www.epa.gov/scram/air-quality-dispersion-modeling-preferred-and-recommended-models",
+          "description": "EPA-preferred steady-state plume model for air dispersion."
+        },
+        {
+          "name": "OpenLCA",
+          "url": "https://www.openlca.org/",
+          "description": "Open-source life cycle assessment software."
+        },
+        {
+          "name": "SimaPro",
+          "url": "https://simapro.com/",
+          "description": "Life cycle assessment software for sustainability and environmental product analysis."
+        },
+        {
+          "name": "Sphera LCA for Experts",
+          "url": "https://sphera.com/solutions/product-stewardship/life-cycle-assessment-software-and-data/lca-for-experts/",
+          "description": "Life cycle assessment and product sustainability software."
+        },
+        {
+          "name": "Brightway",
+          "url": "https://docs.brightway.dev/en/latest/",
+          "description": "Open-source Python framework for life-cycle inventory and environmental impact assessment using large datasets."
+        },
+        {
+          "name": "EnergyPlus",
+          "url": "https://energyplus.net/",
+          "description": "Open-source whole-building energy simulation engine funded by the US Department of Energy."
+        },
+        {
+          "name": "OpenStudio",
+          "url": "https://openstudio.net/",
+          "description": "Open-source tools for building energy modeling with EnergyPlus and daylighting analysis."
+        },
+        {
+          "name": "Ladybug Tools",
+          "url": "https://www.ladybug.tools/",
+          "description": "Open-source environmental design plugins for Grasshopper and Python covering climate, daylight, energy, and comfort analysis."
+        },
+        {
+          "name": "One Click LCA",
+          "url": "https://oneclicklca.com/",
+          "description": "Embodied carbon and life cycle assessment for buildings and infrastructure."
+        },
+        {
+          "name": "WASP",
+          "url": "https://www.epa.gov/hydrowq/water-quality-analysis-simulation-program-wasp",
+          "description": "EPA water quality simulation for rivers, lakes, and estuaries."
+        },
+        {
+          "name": "QUAL2K",
+          "url": "https://qual2k.com/",
+          "description": "River and stream water quality model."
+        },
+        {
+          "name": "CALPUFF",
+          "url": "https://src.com/",
+          "description": "Lagrangian puff model for long-range air pollutant dispersion."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Wastewater Treatment",
+          "items": [
+            {
+              "name": "BioWin",
+              "url": "https://envirosim.com/",
+              "description": "Wastewater treatment plant process simulation."
+            },
+            {
+              "name": "GPS-X",
+              "url": "https://www.hydromantis.com/",
+              "description": "Modeling and simulation of municipal and industrial wastewater plants."
+            },
+            {
+              "name": "SUMO",
+              "url": "https://dynamita.com/",
+              "description": "Wastewater process simulation with open model code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "BIM & Digital Twins",
+      "items": [
+        {
+          "name": "Bentley iTwin Platform",
+          "url": "https://www.bentley.com/software/itwin-platform/",
+          "description": "Infrastructure digital twin platform for engineering data, visualization, analytics, and operations."
+        },
+        {
+          "name": "Autodesk Forma",
+          "url": "https://www.autodesk.com/products/forma/overview",
+          "description": "Cloud-based early-stage planning and design analysis for AEC."
+        },
+        {
+          "name": "BIM Craft",
+          "description": "Open-Source BIM software for AEC workflows with support for Revit and IFC files.",
+          "url": "https://github.com/IPedrax/BIMCraft"
+        },
+        {
+          "name": "Tekla PowerFab",
+          "url": "https://www.tekla.com/products/tekla-powerfab",
+          "description": "Steel fabrication management software suite providing real-time operational control and visibility."
+        },
+        {
+          "name": "Tekla Model Sharing",
+          "url": "https://www.tekla.com/products/tekla-model-sharing",
+          "description": "Cloud-based BIM collaboration tool enabling multi-user editing on Tekla Structures models."
+        },
+        {
+          "name": "Autodesk Tandem",
+          "url": "https://intandem.autodesk.com/",
+          "description": "Digital twin platform for facility handover and operations."
+        },
+        {
+          "name": "Esri ArcGIS GeoBIM",
+          "url": "https://www.esri.com/en-us/arcgis/products/arcgis-geobim/overview",
+          "description": "Connects GIS and BIM data for project and asset context."
+        },
+        {
+          "name": "Speckle",
+          "url": "https://speckle.systems/",
+          "description": "Open-source data platform for AEC interoperability and automation."
+        },
+        {
+          "name": "Bonsai",
+          "url": "https://bonsaibim.org/",
+          "description": "Open-source BIM authoring built around IFC workflows."
+        },
+        {
+          "name": "IfcOpenShell",
+          "url": "https://ifcopenshell.org/",
+          "description": "Open-source IFC toolkit for BIM automation and interoperability."
+        },
+        {
+          "name": "IfcConvert",
+          "url": "https://docs.ifcopenshell.org/ifcconvert/usage.html",
+          "description": "IfcOpenShell command-line converter from IFC to OBJ, glTF, STEP, IGES, DAE, SVG floor plans, and other geometry formats."
+        },
+        {
+          "name": "BlenderBIM Add-on",
+          "url": "https://blenderbim.org/",
+          "description": "Open-source BIM authoring add-on for Blender, now part of the Bonsai ecosystem."
+        },
+        {
+          "name": "ifcMCP",
+          "url": "https://github.com/smartaec/ifcMCP",
+          "description": "Model Context Protocol server built on IfcOpenShell that lets LLM agents query entities and properties in IFC files."
+        },
+        {
+          "name": "Bonsai-mcp",
+          "url": "https://github.com/JotaDeRodriguez/Bonsai_mcp",
+          "description": "Model Context Protocol server for Blender and Bonsai that lets LLMs inspect, query, and modify IFC models."
+        },
+        {
+          "name": "ifc-bonsai-mcp",
+          "url": "https://github.com/Show2Instruct/ifc-bonsai-mcp",
+          "description": "Model Context Protocol server that connects LLMs to IFC-based BIM authoring workflows in Blender through Bonsai."
+        },
+        {
+          "name": "ifcx-mcp",
+          "url": "https://github.com/louistrue/ifcx-mcp",
+          "description": "Model Context Protocol server for authoring IFC5/IFCX models with spatial structures, geometry, materials, classifications, validation, and glTF preview."
+        },
+        {
+          "name": "Awesome IFC Tools",
+          "url": "https://github.com/QuantumNovice/Awesome-IFC-tools",
+          "description": "Curated list of open-source tools and libraries for IFC workflows."
+        },
+        {
+          "name": "Solibri",
+          "url": "https://www.solibri.com/",
+          "description": "Model checking, coordination, and information takeoff for BIM."
+        },
+        {
+          "name": "Navisworks",
+          "url": "https://www.autodesk.com/products/navisworks/overview",
+          "description": "Model coordination, clash detection, and 4D review."
+        },
+        {
+          "name": "Revizto",
+          "url": "https://revizto.com/",
+          "description": "BIM coordination, issue tracking, and model-based collaboration."
+        },
+        {
+          "name": "OpenSpace",
+          "url": "https://www.openspace.ai/",
+          "description": "360-degree construction capture and AI-powered field documentation."
+        },
+        {
+          "name": "Buildots",
+          "url": "https://buildots.com/",
+          "description": "AI-based construction progress tracking using site imagery and BIM."
+        },
+        {
+          "name": "DroneDeploy",
+          "url": "https://www.dronedeploy.com/",
+          "description": "Reality capture, drone mapping, and site documentation."
+        },
+        {
+          "name": "buildingSMART Data Dictionary",
+          "url": "https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/",
+          "description": "Free service for shared built-environment terms, classifications, properties, and machine-readable BIM definitions."
+        },
+        {
+          "name": "House Planner",
+          "url": "https://github.com/egmalt/house-planner",
+          "description": "Open-source self-hosted web planner for a private house: true-scale 2D plan, 3D view, satellite site overlay, sewer, electrical, water and underfloor heating layouts with design checks, and a bill of materials."
+        },
+        {
+          "name": "BIM Guard",
+          "url": "https://bim-guard.xyz/",
+          "description": "Open-source BIM compliance application: upload IFC models, check them against buildingSMART IDS rules and ISO 19650 naming, and generate reports with BCF issues."
+        },
+        {
+          "name": "Qonic",
+          "url": "https://qonic.com/",
+          "description": "Cloud BIM modeling platform for editing large IFC models, with automatic classification and model validation."
+        },
+        {
+          "name": "Snaptrude",
+          "url": "https://www.snaptrude.com/",
+          "description": "Browser-based collaborative BIM for early design with Revit interoperability."
+        },
+        {
+          "name": "Arcol",
+          "url": "https://arcol.io/",
+          "description": "Browser-based collaborative tool for early-stage building design and feasibility."
+        },
+        {
+          "name": "Motif",
+          "url": "https://motif.io/",
+          "description": "Cloud BIM platform for collaborative and AI-assisted building design."
+        },
+        {
+          "name": "Hypar",
+          "url": "https://hypar.io/",
+          "description": "Cloud space planning and building layout platform."
+        },
+        {
+          "name": "TestFit",
+          "url": "https://www.testfit.io/",
+          "description": "Real estate feasibility and site planning software for building and parking layouts."
+        },
+        {
+          "name": "That Open Engine",
+          "url": "https://github.com/ThatOpen/engine_components",
+          "description": "Open-source TypeScript components for building browser-based BIM and IFC applications."
+        },
+        {
+          "name": "xeokit SDK",
+          "url": "https://xeokit.io/",
+          "description": "JavaScript SDK for viewing large BIM and IFC models in the browser."
+        },
+        {
+          "name": "IfcTester",
+          "url": "https://docs.ifcopenshell.org/ifctester.html",
+          "description": "IfcOpenShell tool for authoring IDS files and checking IFC models against them, with HTML, JSON, and BCF reports."
+        },
+        {
+          "name": "buildingSMART Validation Service",
+          "url": "https://validate.buildingsmart.org/",
+          "description": "Free online service from buildingSMART that checks IFC files against the schema and normative rules."
+        },
+        {
+          "name": "BIMcollab Zoom",
+          "url": "https://www.bimcollab.com/en/products/bimcollab-zoom/",
+          "description": "IFC model viewer and checker for clash detection, smart views, and BCF issue management."
+        },
+        {
+          "name": "dRofus",
+          "url": "https://www.drofus.com/en/",
+          "description": "Planning and data management for building programs, room data, equipment, and BIM requirements."
+        },
+        {
+          "name": "Dalux",
+          "url": "https://www.dalux.com/",
+          "description": "BIM viewer and construction field management for quality, safety, handover, and facility management."
+        },
+        {
+          "name": "SYNCHRO 4D",
+          "url": "https://www.bentley.com/products/synchro-4d/",
+          "description": "4D construction planning and schedule simulation linked to BIM."
+        },
+        {
+          "name": "ProjectWise",
+          "url": "https://www.bentley.com/products/projectwise/",
+          "description": "Engineering document management and project collaboration."
+        },
+        {
+          "name": "Oracle Aconex",
+          "url": "https://www.oracle.com/construction-engineering/aconex/",
+          "description": "Common data environment for document control on large projects."
+        },
+        {
+          "name": "Dynamo",
+          "url": "https://dynamobim.org/",
+          "description": "Visual programming for Revit and Civil 3D."
+        },
+        {
+          "name": "BIMvision",
+          "url": "https://bimvision.eu/",
+          "description": "Free IFC model viewer."
+        }
+      ]
+    },
+    {
+      "title": "Reality Capture & Surveying",
+      "items": [
+        {
+          "name": "Leica Cyclone 3DR",
+          "url": "https://leica-geosystems.com/products/laser-scanners/software/leica-cyclone/leica-cyclone-3dr",
+          "description": "Point cloud processing, mesh creation, and deliverables for laser scanning."
+        },
+        {
+          "name": "Leica Infinity",
+          "url": "https://leica-geosystems.com/products/gnss-systems/software/leica-infinity",
+          "description": "Survey data processing software."
+        },
+        {
+          "name": "Trimble Business Center",
+          "url": "https://geospatial.trimble.com/products-and-solutions/trimble-business-center",
+          "description": "Survey CAD, GNSS, scanning, photogrammetry, and construction data workflows."
+        },
+        {
+          "name": "Autodesk ReCap Pro",
+          "url": "https://www.autodesk.com/products/recap/overview",
+          "description": "Reality capture and point cloud processing."
+        },
+        {
+          "name": "RealityScan",
+          "url": "https://www.realityscan.com/",
+          "description": "Photogrammetry and laser-scan 3D reconstruction, formerly RealityCapture."
+        },
+        {
+          "name": "Agisoft Metashape",
+          "url": "https://www.agisoft.com/",
+          "description": "Photogrammetry software for processing imagery into point clouds, meshes, and orthomosaics."
+        },
+        {
+          "name": "Pix4Dmapper",
+          "url": "https://www.pix4d.com/product/pix4dmapper-photogrammetry-software/",
+          "description": "Photogrammetry and drone mapping software."
+        },
+        {
+          "name": "CloudCompare",
+          "url": "https://www.cloudcompare.org/",
+          "description": "Open-source point cloud and mesh processing software."
+        },
+        {
+          "name": "Potree",
+          "url": "https://potree.org/",
+          "description": "Web-based point cloud renderer."
+        },
+        {
+          "name": "OpenDroneMap",
+          "url": "https://opendronemap.org/odm/",
+          "description": "Open-source aerial imagery toolkit that produces orthophotos, elevation models, point clouds, and textured 3D models."
+        },
+        {
+          "name": "PDAL",
+          "url": "https://pdal.org/",
+          "description": "Open-source library and command-line tools for translating and processing point cloud data."
+        },
+        {
+          "name": "Open3D",
+          "url": "https://www.open3d.org/",
+          "description": "Open-source library for 3D data processing, including point cloud registration, meshing, and visualization."
+        },
+        {
+          "name": "FARO SCENE",
+          "url": "https://www.faro.com/en/Products/Software/SCENE-Software",
+          "description": "Laser scan registration and point cloud processing."
+        },
+        {
+          "name": "Trimble RealWorks",
+          "url": "https://geospatial.trimble.com/en/products/software/trimble-realworks",
+          "description": "Point cloud registration, analysis, and modeling."
+        },
+        {
+          "name": "iTwin Capture Modeler",
+          "url": "https://www.bentley.com/products/itwin-capture-modeler/",
+          "description": "Reality meshes from photos and point clouds, formerly ContextCapture."
+        },
+        {
+          "name": "Meshroom",
+          "url": "https://alicevision.org/#meshroom",
+          "description": "Open-source photogrammetry built on AliceVision."
+        },
+        {
+          "name": "COLMAP",
+          "url": "https://colmap.github.io/",
+          "description": "Open-source structure-from-motion and multi-view stereo."
+        },
+        {
+          "name": "LAStools",
+          "url": "https://rapidlasso.de/product-overview/",
+          "description": "Fast command-line tools for processing LiDAR point clouds."
+        },
+        {
+          "name": "Polycam",
+          "url": "https://poly.cam/",
+          "description": "Mobile LiDAR and photogrammetry scanning for phones and tablets."
+        },
+        {
+          "name": "KIRI Engine",
+          "url": "https://www.kiriengine.app/",
+          "description": "Mobile and web photogrammetry and 3D Gaussian splatting."
+        },
+        {
+          "name": "Mini5Planner",
+          "url": "https://www.anleggtech.no/en/mini5planner",
+          "description": "Photogrammetry flight planner for DJI Fly drones that exports WPML KMZ missions."
+        }
+      ]
+    },
+    {
+      "title": "Calculations",
+      "items": [
+        {
+          "name": "SMath Studio",
+          "url": "https://en.smath.com/view/SMathStudio/summary",
+          "description": "Free mathematical notebook program for engineering calculations."
+        },
+        {
+          "name": "Mathcad",
+          "url": "https://www.ptc.com/en/products/mathcad",
+          "description": "Engineering calculation worksheet software."
+        },
+        {
+          "name": "Blockpad",
+          "url": "https://blockpad.net/",
+          "description": "Dynamic calculation documents that work like a spreadsheet."
+        },
+        {
+          "name": "EngineeringPaper.xyz",
+          "url": "https://engineeringpaper.xyz",
+          "description": "Free and open-source browser-based engineering calculations."
+        },
+        {
+          "name": "MATLAB",
+          "url": "https://www.mathworks.com/products/matlab.html",
+          "description": "Numerical computing software by MathWorks."
+        },
+        {
+          "name": "GNU Octave",
+          "url": "https://octave.org/",
+          "description": "Free and open-source alternative to MATLAB."
+        },
+        {
+          "name": "R",
+          "url": "https://www.r-project.org/",
+          "description": "Programming language for statistical computing and data analysis."
+        },
+        {
+          "name": "Wolfram Mathematica",
+          "url": "https://www.wolfram.com/mathematica/",
+          "description": "Technical computing software."
+        },
+        {
+          "name": "SageMath",
+          "url": "https://www.sagemath.org/",
+          "description": "Free and open-source mathematical software system."
+        },
+        {
+          "name": "Maxima",
+          "url": "https://maxima.sourceforge.io/",
+          "description": "Free and open-source computer algebra system."
+        },
+        {
+          "name": "Scilab",
+          "url": "https://www.scilab.org/",
+          "description": "Free and open-source numerical computing software."
+        },
+        {
+          "name": "Julia",
+          "url": "https://julialang.org/",
+          "description": "High-level programming language for numerical and scientific computing."
+        },
+        {
+          "name": "TEDDS",
+          "url": "https://www.tekla.com/products/tekla-tedds",
+          "description": "Productivity tool for repetitive structural calculations."
+        },
+        {
+          "name": "SymPy",
+          "url": "https://docs.sympy.org/latest/index.html",
+          "description": "Open-source Python library for symbolic algebra, equation solving, calculus, matrices, and engineering mathematics."
+        },
+        {
+          "name": "Construction Takeoff Practice Plans",
+          "url": "https://github.com/krflol/takeoff-field-tools-practice-plans",
+          "description": "Five free synthetic construction plan sets with answer schedules and a facilitator guide for practicing counts, lengths, areas, and volumes."
+        },
+        {
+          "name": "Construction Charts",
+          "url": "https://github.com/klm-labs/construction-charts",
+          "description": "CC BY 4.0 CSV and PDF tables: stair rise and run, roof pitch, board feet, concrete bags, crown angles."
+        },
+        {
+          "name": "Jupyter",
+          "url": "https://jupyter.org/",
+          "description": "Interactive notebooks combining code, equations, and results."
+        },
+        {
+          "name": "Calcs.com",
+          "url": "https://calcs.com/",
+          "description": "Cloud structural calculations for beams, columns, and connections, formerly ClearCalcs."
+        },
+        {
+          "name": "CalcTree",
+          "url": "https://www.calctree.com/",
+          "description": "Collaborative engineering calculation documents."
+        }
+      ]
+    },
+    {
+      "title": "Web Calculators",
+      "items": [
+        {
+          "name": "ComplyOnSite",
+          "url": "https://complyonsite.com/tools",
+          "description": "Free UK site tools: HAVS and noise calculators, RAMS builder, EWC code lookup."
+        },
+        {
+          "name": "UnitConv",
+          "url": "https://unitconv.online/",
+          "description": "Free engineering unit converter for length, area, pressure, energy and more."
+        },
+        {
+          "name": "Calculation Hub Concrete Volume Calculator",
+          "url": "https://calculation-hub.com/construction/concrete-volume",
+          "description": "Free concrete volume and waste estimates; not structural or mix-design advice."
+        },
+        {
+          "name": "Concrete Calculator Hub",
+          "url": "https://concreteestimatorhub.com/",
+          "description": "Concrete volume, bag count, slab, footing and material cost calculators."
+        },
+        {
+          "name": "RoofingCalculatorHQ",
+          "url": "https://roofingcalculatorhq.com",
+          "description": "Roof area, pitch, takeoff, snow/wind load and replacement cost calculators."
+        },
+        {
+          "name": "PitchCalc",
+          "url": "https://pitchcalc.com/?utm_source=github&utm_medium=github&utm_campaign=QuantumNovice_awesome-civil-engineering",
+          "description": "Free browser roof-math tools for pitch, area, rafters, and shingle bundles."
+        },
+        {
+          "name": "Room Meadow Deck Board Calculator",
+          "url": "https://roommeadow.com/deck-board-calculator",
+          "description": "Free rectangular deck board counts with stock lengths and pattern waste."
+        },
+        {
+          "name": "Roof Cost Data",
+          "url": "https://roofcostdata.com/roof-replacement-cost-calculator",
+          "description": "U.S. roof replacement cost estimator by size, material, tear-off and labor."
+        },
+        {
+          "name": "BuildRefs",
+          "url": "https://buildrefs.com",
+          "description": "Concrete, framing, NEC, Manual J and structural calculators citing their codes."
+        },
+        {
+          "name": "Concrete Network Calculator",
+          "url": "https://www.concretenetwork.com/concrete/howmuch/calculator.htm",
+          "description": "Concrete quantity calculator for slabs, footings, columns and premix bags."
+        },
+        {
+          "name": "Concrete Quantity",
+          "url": "https://concretequantity.com",
+          "description": "32 concrete calculators for slabs, footings, walls and stairs; metric/imperial."
+        },
+        {
+          "name": "Libre Calculator",
+          "url": "https://librecalculator.com/calculators/concrete/",
+          "description": "Concrete slab volume calculator with adjustable allowance and worked steps."
+        },
+        {
+          "name": "TrueToolCalc",
+          "url": "https://truetoolcalc.com/",
+          "description": "Concrete, masonry, flooring and roofing calculators with formulas and examples."
+        },
+        {
+          "name": "Hexvan Trade Calculators",
+          "url": "https://hexvan.com/tools",
+          "description": "Trade calculators for concrete, brick, tile, paint, voltage drop and BTU sizing."
+        },
+        {
+          "name": "Level Commercial Building Value & Trade Expenditure Calculator",
+          "url": "https://levelcfo.com/tools/building-revenue-calculator/",
+          "description": "US commercial building replacement value and 17-trade O&M/capex cost model."
+        },
+        {
+          "name": "YardCalc",
+          "url": "https://getyardcalc.com/",
+          "description": "Concrete, asphalt, gravel and sand quantity and cost calculators."
+        },
+        {
+          "name": "ProjectCalcs",
+          "url": "https://projectcalcs.com/",
+          "description": "Material quantity calculators for concrete, brick, rebar, flooring and roofing."
+        },
+        {
+          "name": "Modern CFO Cost Segregation Calculator",
+          "url": "https://freecostseg.com/calculator/",
+          "description": "Cost segregation calculator estimating accelerated depreciation tax savings."
+        },
+        {
+          "name": "Site Docs Pack Calculators",
+          "url": "https://sitedocs.bongshai.com/calculators/",
+          "description": "Concrete, footing, rebar, steel weight, stair and roof calculators, US/metric."
+        },
+        {
+          "name": "Construclytic",
+          "url": "https://construclytic.com/",
+          "description": "Free construction calculators with visible formulas; no sign-up."
+        },
+        {
+          "name": "Build Calculator",
+          "url": "https://www.buildcalculator.org/",
+          "description": "Cubic yard and tonnage calculators for gravel, concrete, mulch and asphalt."
+        },
+        {
+          "name": "cv.cm Concrete Calculator",
+          "url": "https://cv.cm/en/concrete/",
+          "description": "Slab, footing, wall, column, tube and stair volume with waste and bag counts."
+        },
+        {
+          "name": "ProofGrit CMT Calculators",
+          "url": "https://proofgrit.com/tools",
+          "description": "Free materials testing calculators: ASTM C39, ACI 318, Proctor, sieve, USCS."
+        },
+        {
+          "name": "Alsaba Cloud Rebar Weight Calculator",
+          "url": "https://alsaba.cloud/en/tools/rebar-weight",
+          "description": "Rebar weight per meter for 8-32 mm bars and total weight by count and length."
+        }
+      ],
+      "sections": [
+        {
+          "title": "Structure Analysis",
+          "items": [
+            {
+              "name": "BeamGuru Beam Calculator",
+              "url": "https://beamguru.com/beam/",
+              "description": "Interactive beam analysis with reactions, axial, shear and moment diagrams."
+            },
+            {
+              "name": "Calculadora Estructuras",
+              "url": "https://www.calculadoraestructuras.es/",
+              "description": "Spanish structural calculators: beams, buckling (EC3/CTE), trusses, timber."
+            },
+            {
+              "name": "RodX Beam Calculator",
+              "url": "https://rodxcalc.com/beam-calculator",
+              "description": "Continuous beam analysis with hinges, reactions, shear, moment and deflection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Drafting",
+      "items": [
+        {
+          "name": "AutoCAD",
+          "url": "https://www.autodesk.com/products/autocad/overview",
+          "description": "CAD software."
+        },
+        {
+          "name": "MicroStation",
+          "url": "https://www.bentley.com/software/microstation/",
+          "description": "CAD software for architecture, engineering, and construction."
+        },
+        {
+          "name": "BricsCAD",
+          "url": "https://bricscad.octave.com/bricscad",
+          "description": "CAD software for AEC."
+        },
+        {
+          "name": "AutoCAD Architecture",
+          "url": "https://www.autodesk.com/products/autocad/included-toolsets/autocad-architecture",
+          "description": "CAD software for architectural design."
+        },
+        {
+          "name": "nanoCAD",
+          "url": "https://nanocad.com/",
+          "description": "CAD platform."
+        },
+        {
+          "name": "OpenRail Designer",
+          "url": "https://www.bentley.com/software/openrail-designer/",
+          "description": "Rail design software."
+        },
+        {
+          "name": "OpenBuildings Designer",
+          "url": "https://www.bentley.com/software/openbuildings-designer/",
+          "description": "BIM software for building design and documentation."
+        },
+        {
+          "name": "QCAD",
+          "url": "https://www.qcad.org/en/",
+          "description": "Open-source 2D CAD application for technical drawings, plans, details, schematics, and DXF/DWG workflows."
+        },
+        {
+          "name": "Cicada",
+          "url": "https://hexenwerkzeug.com/tools/cicada",
+          "description": "Free browser-based 2D CAD that opens DWG and DXF files and saves DXF and SVG, with no install or upload."
+        },
+        {
+          "name": "LibreCAD",
+          "url": "https://librecad.org/",
+          "description": "Open-source 2D CAD."
+        },
+        {
+          "name": "DraftSight",
+          "url": "https://www.draftsight.com/",
+          "description": "2D and 3D CAD compatible with DWG."
+        },
+        {
+          "name": "ZWCAD",
+          "url": "https://www.zwsoft.com/product/zwcad",
+          "description": "DWG-compatible CAD software."
+        },
+        {
+          "name": "GstarCAD",
+          "url": "https://www.gstarcad.net/",
+          "description": "DWG-compatible CAD software."
+        },
+        {
+          "name": "progeCAD",
+          "url": "https://www.progesoft.com/",
+          "description": "DWG-compatible CAD software."
+        },
+        {
+          "name": "Horezmi",
+          "url": "https://horezmi.com/",
+          "description": "Converts scans, PDFs, phone photos and hand sketches of floor plans into editable DWG and DXF, with walls, rooms and dimensions on layers."
+        },
+        {
+          "name": "LinceCAD",
+          "url": "https://www.lincecad.com/en/",
+          "description": "Commercial 2D and 3D CAD for Windows and Linux that opens and saves DWG and DXF files natively."
+        }
+      ]
+    },
+    {
+      "title": "3D Modelling",
+      "items": [
+        {
+          "name": "Revit",
+          "url": "https://www.autodesk.com/products/revit/overview",
+          "description": "BIM software."
+        },
+        {
+          "name": "3ds Max",
+          "url": "https://www.autodesk.com/products/3ds-max/overview",
+          "description": "3D modeling, animation, and rendering software."
+        },
+        {
+          "name": "SketchUp",
+          "url": "https://www.sketchup.com/",
+          "description": "3D modeling software."
+        },
+        {
+          "name": "Blender",
+          "url": "https://www.blender.org/",
+          "description": "Open-source 3D creation software."
+        },
+        {
+          "name": "Rhino",
+          "url": "https://www.rhino3d.com/",
+          "description": "3D modeling software for architecture, engineering, and product design."
+        },
+        {
+          "name": "Civil 3D",
+          "url": "https://www.autodesk.com/products/civil-3d/overview",
+          "description": "Civil engineering design and documentation software."
+        },
+        {
+          "name": "Autodesk Fusion",
+          "url": "https://www.autodesk.com/products/fusion-360/overview",
+          "description": "Integrated cloud-based 3D CAD, CAM, CAE, and PCB software for product design and manufacturing."
+        },
+        {
+          "name": "InfraWorks",
+          "url": "https://www.autodesk.com/products/infraworks/overview",
+          "description": "Infrastructure design and engineering software."
+        },
+        {
+          "name": "ArchiCAD",
+          "url": "https://graphisoft.com/solutions/archicad",
+          "description": "BIM software for architects."
+        },
+        {
+          "name": "FreeCAD",
+          "url": "https://www.freecad.org/",
+          "description": "Open-source parametric 3D modeler for drafting, modeling, and engineering workflows."
+        },
+        {
+          "name": "Inventor",
+          "url": "https://www.autodesk.com/products/inventor/overview",
+          "description": "3D CAD software providing professional mechanical design, documentation, and product simulation tools."
+        },
+        {
+          "name": "Rhino.Inside.Revit",
+          "url": "https://www.rhino3d.com/inside/revit/1.0/",
+          "description": "Rhino and Grasshopper inside Revit."
+        },
+        {
+          "name": "Fint-Revit",
+          "url": "https://github.com/QuantumNovice/fint-revit",
+          "description": "Desktop utility that detects installed Revit versions and manages their add-ins."
+        },
+        {
+          "name": "Grasshopper",
+          "url": "https://www.grasshopper3d.com/",
+          "description": "Visual programming environment for Rhino."
+        },
+        {
+          "name": "OpenSCAD",
+          "url": "https://openscad.org/about.html",
+          "description": "Open-source script-based solid 3D CAD modeler for precise, reproducible, and parameterized geometry."
+        },
+        {
+          "name": "Allplan",
+          "url": "https://www.allplan.com/",
+          "description": "BIM software for architecture, structural engineering, precast, and bridge design."
+        },
+        {
+          "name": "Vectorworks Architect",
+          "url": "https://www.vectorworks.net/en-US/architect",
+          "description": "BIM and CAD software for architectural design, documentation, and visualization."
+        },
+        {
+          "name": "Twinmotion",
+          "url": "https://www.twinmotion.com/",
+          "description": "Real-time architectural and infrastructure visualization built on Unreal Engine."
+        },
+        {
+          "name": "Maya",
+          "url": "https://www.autodesk.com/products/maya/overview",
+          "description": "3D animation, modeling, simulation, and rendering software widely used for feature films, TV, and video games."
+        },
+        {
+          "name": "Unreal Engine",
+          "url": "https://www.unrealengine.com/",
+          "description": "Real-time 3D engine for architectural visualization and digital twins."
+        },
+        {
+          "name": "Unity",
+          "url": "https://unity.com/",
+          "description": "Real-time 3D engine for visualization, AR/VR, and digital twins."
+        },
+        {
+          "name": "NVIDIA Omniverse",
+          "url": "https://www.nvidia.com/en-us/omniverse/",
+          "description": "OpenUSD platform for 3D collaboration, simulation, and digital twins."
+        },
+        {
+          "name": "Lumion",
+          "url": "https://lumion.com/",
+          "description": "Real-time architectural rendering."
+        },
+        {
+          "name": "Enscape",
+          "url": "https://www.chaos.com/enscape",
+          "description": "Real-time rendering plugin for Revit, SketchUp, Rhino, and Archicad."
+        },
+        {
+          "name": "D5 Render",
+          "url": "https://www.d5render.com/",
+          "description": "Real-time ray-traced architectural rendering."
+        },
+        {
+          "name": "V-Ray",
+          "url": "https://www.chaos.com/vray",
+          "description": "Photorealistic rendering for 3ds Max, SketchUp, Rhino, and Revit."
+        },
+        {
+          "name": "Chaos Vantage",
+          "url": "https://www.chaos.com/vantage",
+          "description": "Real-time ray-traced exploration of large scenes."
+        },
+        {
+          "name": "AutoCAD Plant 3D",
+          "url": "https://www.autodesk.com/products/autocad-plant-3d/overview",
+          "description": "Plant design and piping layout."
+        }
+      ]
+    },
+    {
+      "title": "GIS",
+      "items": [
+        {
+          "name": "ArcGIS",
+          "url": "https://www.esri.com/en-us/arcgis/about-arcgis/overview",
+          "description": "GIS software by Esri."
+        },
+        {
+          "name": "QGIS",
+          "url": "https://qgis.org/",
+          "description": "Open-source GIS software."
+        },
+        {
+          "name": "AI Segmentation by TerraLab",
+          "url": "https://github.com/TerraLabAI/QGIS_AI-Segmentation",
+          "description": "QGIS plugin that segments buildings, trees and any object from satellite and drone imagery into vector polygons."
+        },
+        {
+          "name": "SAGA",
+          "url": "https://saga-gis.sourceforge.io/",
+          "description": "GIS for editing and analyzing spatial data."
+        },
+        {
+          "name": "GRASS GIS",
+          "url": "https://grass.osgeo.org/",
+          "description": "GIS suite for geospatial data management, analysis, modeling, and visualization."
+        },
+        {
+          "name": "AutoCAD Map 3D",
+          "url": "https://www.autodesk.com/products/autocad/included-toolsets/autocad-map-3d",
+          "description": "GIS and mapping software."
+        },
+        {
+          "name": "ArcGIS CityEngine",
+          "url": "https://www.esri.com/en-us/arcgis/products/arcgis-cityengine/overview",
+          "description": "3D urban design and modeling software."
+        },
+        {
+          "name": "Global Mapper",
+          "url": "https://www.bluemarblegeo.com/global-mapper/",
+          "description": "GIS and remote sensing software."
+        },
+        {
+          "name": "GeoServer",
+          "url": "https://geoserver.org/",
+          "description": "Open-source server for sharing geospatial data."
+        },
+        {
+          "name": "ENVI",
+          "url": "https://www.nv5geospatialsoftware.com/Products/ENVI",
+          "description": "Remote sensing and image analysis software."
+        },
+        {
+          "name": "Geospatial Modelling Environment",
+          "url": "https://www.spatialecology.com/gme/",
+          "description": "GIS software for environmental and ecological modeling."
+        },
+        {
+          "name": "Cesium",
+          "url": "https://cesium.com/",
+          "description": "Platform for 3D geospatial visualization."
+        },
+        {
+          "name": "OpenCities Map",
+          "url": "https://www.bentley.com/software/opencities-map/",
+          "description": "Bentley geospatial mapping and infrastructure GIS."
+        },
+        {
+          "name": "PostGIS",
+          "url": "https://postgis.net/",
+          "description": "Spatial database extender for PostgreSQL."
+        },
+        {
+          "name": "Mapbox",
+          "url": "https://www.mapbox.com/",
+          "description": "Maps, geocoding, routing, and location APIs."
+        },
+        {
+          "name": "Google Earth Engine",
+          "url": "https://earthengine.google.com/",
+          "description": "Planetary-scale geospatial analysis platform."
+        },
+        {
+          "name": "Kepler.gl",
+          "url": "https://kepler.gl/",
+          "description": "Open-source geospatial analysis and visualization tool."
+        },
+        {
+          "name": "Felt",
+          "url": "https://www.felt.com/platform/web-gis",
+          "description": "Collaborative cloud GIS for spatial analysis, infrastructure mapping, dashboards, and stakeholder-facing web maps."
+        },
+        {
+          "name": "GDAL",
+          "url": "https://gdal.org/",
+          "description": "Translator library and command-line tools for raster and vector geospatial formats."
+        },
+        {
+          "name": "MapInfo Pro",
+          "url": "https://www.precisely.com/product/precisely-mapinfo/mapinfo-pro",
+          "description": "Desktop GIS for mapping and spatial analysis."
+        },
+        {
+          "name": "WhiteboxTools",
+          "url": "https://www.whiteboxgeo.com/",
+          "description": "Geospatial analysis with strong terrain and hydrology tools."
+        },
+        {
+          "name": "QField",
+          "url": "https://qfield.org/",
+          "description": "Mobile field data collection for QGIS projects."
+        },
+        {
+          "name": "ArcGIS Field Maps",
+          "url": "https://www.esri.com/en-us/arcgis/products/arcgis-field-maps/overview",
+          "description": "Mobile mapping and field data collection."
+        },
+        {
+          "name": "JOSM",
+          "url": "https://josm.openstreetmap.de/",
+          "description": "Desktop editor for OpenStreetMap."
+        }
+      ]
+    },
+    {
+      "title": "Project Management",
+      "items": [
+        {
+          "name": "OpenConstructionERP",
+          "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
+          "description": "Open-source construction cost estimation and project management with BOQ, 4D/5D planning, CAD/BIM takeoff, and regional cost items."
+        },
+        {
+          "name": "BidWright",
+          "url": "https://github.com/braedonsaunders/bidwright",
+          "description": "Open-source construction estimating with AI intake, 2D/3D/PDF/BIM takeoff, pricing, and quotes."
+        },
+        {
+          "name": "BeaconHS",
+          "url": "https://github.com/braedonsaunders/beaconhs",
+          "description": "Open-source HSE platform for industrial construction: incidents, permits, inspections, and contractor safety."
+        },
+        {
+          "name": "AASHTOWare Project SiteManager",
+          "url": "https://www.aashtowareproject.org/smr",
+          "description": "Construction contract administration, tracking, reporting, and analysis."
+        },
+        {
+          "name": "Oracle Primavera P6",
+          "url": "https://www.oracle.com/industries/construction-engineering/primavera-p6/",
+          "description": "Enterprise project portfolio management and scheduling."
+        },
+        {
+          "name": "Procore",
+          "url": "https://www.procore.com/",
+          "description": "Cloud-based construction project management."
+        },
+        {
+          "name": "Microsoft Project",
+          "url": "https://www.microsoft.com/microsoft-365/project/project-management-software",
+          "description": "Project scheduling, resource allocation, and budget management."
+        },
+        {
+          "name": "Asana",
+          "url": "https://asana.com/",
+          "description": "Cloud-based collaboration and work management."
+        },
+        {
+          "name": "Trello",
+          "url": "https://trello.com/",
+          "description": "Visual project management using boards, lists, and cards."
+        },
+        {
+          "name": "Wrike",
+          "url": "https://www.wrike.com/",
+          "description": "Cloud project management with task tracking and workflows."
+        },
+        {
+          "name": "monday.com",
+          "url": "https://monday.com/",
+          "description": "Work management and project tracking platform."
+        },
+        {
+          "name": "Basecamp",
+          "url": "https://basecamp.com/",
+          "description": "Project management and collaboration."
+        },
+        {
+          "name": "Smartsheet",
+          "url": "https://www.smartsheet.com/",
+          "description": "Work management, collaboration, and automation."
+        },
+        {
+          "name": "Podio",
+          "url": "https://www.podio.com/",
+          "description": "Work management and collaboration platform."
+        },
+        {
+          "name": "Autodesk Build",
+          "url": "https://construction.autodesk.com/products/autodesk-build/",
+          "description": "Construction management platform within Autodesk Construction Cloud."
+        },
+        {
+          "name": "Buildertrend",
+          "url": "https://www.buildertrend.com/",
+          "description": "Residential construction management software."
+        },
+        {
+          "name": "Fieldwire",
+          "url": "https://www.fieldwire.com/",
+          "description": "Construction task, plan, punch list, and field coordination software."
+        },
+        {
+          "name": "OpenProject BIM",
+          "url": "https://www.openproject.org/bim-project-management/",
+          "description": "Open-source construction project management with scheduling, cost tracking, IFC viewing, and BCF issue workflows."
+        },
+        {
+          "name": "Togal.AI",
+          "url": "https://www.togal.ai/",
+          "description": "AI-assisted quantity takeoff that detects and measures spaces and elements on construction drawings."
+        },
+        {
+          "name": "ALICE Technologies",
+          "url": "https://www.alicetechnologies.com/",
+          "description": "Construction schedule optimization that simulates and compares sequencing scenarios."
+        },
+        {
+          "name": "nPlan",
+          "url": "https://www.nplan.io/",
+          "description": "Schedule risk forecasting for capital projects using historical project data."
+        },
+        {
+          "name": "Trunk Tools",
+          "url": "https://trunktools.com/",
+          "description": "Natural-language search and question answering over construction documents, specs, RFIs, and submittals."
+        },
+        {
+          "name": "Asta Powerproject",
+          "url": "https://eleco.com/products/asta/asta-powerproject/",
+          "description": "Construction planning and scheduling."
+        },
+        {
+          "name": "ProjectLibre",
+          "url": "https://www.projectlibre.com/",
+          "description": "Open-source project scheduling compatible with Microsoft Project."
+        },
+        {
+          "name": "GanttProject",
+          "url": "https://www.ganttproject.biz/",
+          "description": "Free desktop Gantt chart scheduling."
+        }
+      ]
+    },
+    {
+      "title": "Cost Estimating & Quantity Takeoff",
+      "items": [
+        {
+          "name": "RIB CostX",
+          "url": "https://www.rib-software.com/en/rib-costx",
+          "description": "2D and BIM quantity takeoff and estimating."
+        },
+        {
+          "name": "PlanSwift",
+          "url": "https://www.planswift.com/",
+          "description": "Digital takeoff and estimating from plans."
+        },
+        {
+          "name": "On-Screen Takeoff",
+          "url": "https://www.oncenter.com/products/on-screen-takeoff/",
+          "description": "Digital quantity takeoff from construction drawings."
+        },
+        {
+          "name": "STACK",
+          "url": "https://www.stackct.com/",
+          "description": "Cloud takeoff and estimating."
+        },
+        {
+          "name": "HCSS HeavyBid",
+          "url": "https://www.hcss.com/products/construction-estimating-software/",
+          "description": "Estimating and bidding for heavy civil construction."
+        },
+        {
+          "name": "RSMeans Data",
+          "url": "https://www.rsmeans.com/",
+          "description": "Construction cost database for estimating."
+        }
+      ]
+    },
+    {
+      "title": "Spreadsheet",
+      "items": [
+        {
+          "name": "Microsoft Excel",
+          "url": "https://www.microsoft.com/microsoft-365/excel",
+          "description": "Spreadsheet software by Microsoft."
+        },
+        {
+          "name": "Google Sheets",
+          "url": "https://workspace.google.com/products/sheets/",
+          "description": "Online spreadsheet software by Google."
+        },
+        {
+          "name": "LibreOffice Calc",
+          "url": "https://www.libreoffice.org/discover/calc/",
+          "description": "Free and open-source spreadsheet software."
+        },
+        {
+          "name": "Apple Numbers",
+          "url": "https://www.apple.com/numbers/",
+          "description": "Spreadsheet software by Apple."
+        },
+        {
+          "name": "WPS Spreadsheets",
+          "url": "https://www.wps.com/office/spreadsheet/",
+          "description": "Spreadsheet software by WPS Office."
+        },
+        {
+          "name": "Airtable",
+          "url": "https://www.airtable.com/",
+          "description": "Database-style spreadsheet and app platform."
+        },
+        {
+          "name": "Zoho Sheet",
+          "url": "https://www.zoho.com/sheet/",
+          "description": "Online spreadsheet software."
+        },
+        {
+          "name": "Quip Spreadsheets",
+          "url": "https://quip.com/",
+          "description": "Collaborative spreadsheets inside Salesforce Quip."
+        },
+        {
+          "name": "Gnumeric",
+          "url": "https://www.gnumeric.org/",
+          "description": "Open-source spreadsheet focused on responsive handling of large workbooks and accurate numerical calculations."
+        }
+      ]
+    },
+    {
+      "title": "Machine Learning & AI",
+      "items": [
+        {
+          "name": "TensorFlow",
+          "url": "https://www.tensorflow.org/",
+          "description": "Machine learning library developed by Google."
+        },
+        {
+          "name": "PyTorch",
+          "url": "https://pytorch.org/",
+          "description": "Machine learning library."
+        },
+        {
+          "name": "scikit-learn",
+          "url": "https://scikit-learn.org/",
+          "description": "Machine learning library for Python."
+        },
+        {
+          "name": "Weka",
+          "url": "https://www.cs.waikato.ac.nz/ml/weka/",
+          "description": "Machine learning software for data mining and analysis."
+        },
+        {
+          "name": "KNIME",
+          "url": "https://www.knime.com/",
+          "description": "Analytics and machine learning platform."
+        },
+        {
+          "name": "Orange",
+          "url": "https://orangedatamining.com/",
+          "description": "Data mining and predictive modeling."
+        },
+        {
+          "name": "RapidMiner",
+          "url": "https://altair.com/rapidminer",
+          "description": "Data preparation, machine learning, and predictive analytics."
+        },
+        {
+          "name": "XGBoost",
+          "url": "https://xgboost.ai/",
+          "description": "Gradient boosting library."
+        },
+        {
+          "name": "LightGBM",
+          "url": "https://lightgbm.readthedocs.io/",
+          "description": "Gradient boosting library."
+        },
+        {
+          "name": "Ultralytics YOLO",
+          "url": "https://www.ultralytics.com/",
+          "description": "Computer vision models often used for defect detection, traffic analysis, and site imagery workflows."
+        },
+        {
+          "name": "Segment Anything",
+          "url": "https://github.com/facebookresearch/segment-anything",
+          "description": "Foundation model for image segmentation workflows."
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/",
+          "description": "Model, dataset, and machine learning application hub."
+        },
+        {
+          "name": "LangChain",
+          "url": "https://www.langchain.com/",
+          "description": "Framework for building LLM applications and retrieval workflows."
+        },
+        {
+          "name": "LlamaIndex",
+          "url": "https://www.llamaindex.ai/",
+          "description": "Data framework for LLM applications over documents and structured data."
+        },
+        {
+          "name": "PyTorch Geometric",
+          "url": "https://pytorch-geometric.readthedocs.io/en/stable/",
+          "description": "Graph neural network library for infrastructure networks, meshes, point clouds, and other structured engineering data."
+        },
+        {
+          "name": "OpenCV",
+          "url": "https://opencv.org/",
+          "description": "Computer vision library for image and video processing."
+        },
+        {
+          "name": "Keras",
+          "url": "https://keras.io/",
+          "description": "High-level deep learning API."
+        },
+        {
+          "name": "Detectron2",
+          "url": "https://github.com/facebookresearch/detectron2",
+          "description": "Object detection and segmentation library."
+        },
+        {
+          "name": "MMDetection",
+          "url": "https://github.com/open-mmlab/mmdetection",
+          "description": "Object detection toolbox and model zoo."
+        }
+      ]
+    },
+    {
+      "title": "Programming Resources & Libraries",
+      "items": [],
+      "sections": [
+        {
+          "title": "Python",
+          "items": [
+            {
+              "name": "NumPy",
+              "url": "https://numpy.org/",
+              "description": "Numerical arrays, vector operations, and matrix manipulation."
+            },
+            {
+              "name": "SciPy",
+              "url": "https://scipy.org/",
+              "description": "Scientific computing, optimization, sparse matrices, and numerical methods."
+            },
+            {
+              "name": "Pandas",
+              "url": "https://pandas.pydata.org/",
+              "description": "Tabular data analysis for reports, inspections, monitoring data, and spreadsheets."
+            },
+            {
+              "name": "Matplotlib",
+              "url": "https://matplotlib.org/",
+              "description": "Plotting for engineering calculations, reports, and design checks."
+            },
+            {
+              "name": "SfePy",
+              "url": "https://sfepy.org/doc-devel/index.html",
+              "description": "Finite element analysis in Python."
+            },
+            {
+              "name": "OpenSeesPy",
+              "url": "https://openseespydoc.readthedocs.io/",
+              "description": "Python interface for OpenSees structural and geotechnical simulation."
+            },
+            {
+              "name": "sectionproperties",
+              "url": "https://sectionproperties.readthedocs.io/",
+              "description": "Cross-section analysis for structural engineering."
+            },
+            {
+              "name": "GeoPandas",
+              "url": "https://geopandas.org/",
+              "description": "Geospatial data analysis using pandas-like workflows."
+            },
+            {
+              "name": "Shapely",
+              "url": "https://shapely.readthedocs.io/",
+              "description": "Planar geometry operations for GIS, CAD, and spatial workflows."
+            },
+            {
+              "name": "Rasterio",
+              "url": "https://rasterio.readthedocs.io/",
+              "description": "Reading, writing, and processing raster datasets."
+            },
+            {
+              "name": "PySAL",
+              "url": "https://pysal.org/",
+              "description": "Spatial analysis and geostatistics."
+            },
+            {
+              "name": "PyNite",
+              "url": "https://pynite.readthedocs.io/en/stable/",
+              "description": "Python finite element library for beams, frames, plates, load combinations, stability, and P-Delta analysis."
+            },
+            {
+              "name": "GeoEq",
+              "url": "https://github.com/geoeq/geoeq",
+              "description": "Onshore geotechnical workflow: soil classification, lab testing, SPT/CPT interpretation, foundation design, soil dynamics, and liquefaction analysis."
+            },
+            {
+              "name": "ModifiedCamClay",
+              "url": "https://github.com/QuantumNovice/ModifiedCamClay",
+              "description": "Modified Cam Clay constitutive model for drained and undrained triaxial loading."
+            },
+            {
+              "name": "WNTR",
+              "url": "https://github.com/USEPA/WNTR",
+              "description": "EPA Water Network Tool for Resilience for EPANET-compatible water distribution simulation under disaster scenarios."
+            },
+            {
+              "name": "PySWMM",
+              "url": "https://www.pyswmm.org/",
+              "description": "Python interface to EPA SWMM for reading, controlling, and modifying stormwater simulations at runtime."
+            },
+            {
+              "name": "anaStruct",
+              "url": "https://github.com/anastruct/anaStruct",
+              "description": "2D frame and truss structural analysis in Python."
+            },
+            {
+              "name": "concreteproperties",
+              "url": "https://github.com/robbievanleeuwen/concrete-properties",
+              "description": "Section properties, moment-curvature, and interaction diagrams for reinforced concrete sections."
+            },
+            {
+              "name": "opstool",
+              "url": "https://opstool.readthedocs.io/",
+              "description": "Pre-processing, post-processing, and visualization tools for OpenSeesPy models."
+            },
+            {
+              "name": "OpenPile",
+              "url": "https://github.com/TchilDill/openpile",
+              "description": "Python package for laterally and axially loaded pile calculations."
+            },
+            {
+              "name": "COMPAS",
+              "url": "https://compas.dev/",
+              "description": "Open-source Python framework for computational research in architecture, engineering, fabrication, and construction."
+            },
+            {
+              "name": "topologicpy",
+              "url": "https://github.com/wassimj/topologicpy",
+              "description": "Python library for non-manifold topology and spatial modeling of buildings and graphs."
+            },
+            {
+              "name": "concrete-masonry-formulas",
+              "url": "https://github.com/jimny2026a/concrete-masonry-formulas",
+              "description": "Open-sourced formulas and CSV data for concrete volume, bag yields, and brick/CMU counts (JS and Python, MIT); same math as the TrueToolCalc calculators."
+            },
+            {
+              "name": "handcalcs",
+              "url": "https://github.com/connorferster/handcalcs",
+              "description": "Render Python calculations as hand-calculation style LaTeX."
+            },
+            {
+              "name": "forallpeople",
+              "url": "https://github.com/connorferster/forallpeople",
+              "description": "SI units for engineering calculations."
+            },
+            {
+              "name": "ezdxf",
+              "url": "https://github.com/mozman/ezdxf",
+              "description": "Read and write DXF drawings."
+            },
+            {
+              "name": "FloPy",
+              "url": "https://github.com/modflowpy/flopy",
+              "description": "Build, run, and post-process MODFLOW models."
+            },
+            {
+              "name": "PyVista",
+              "url": "https://pyvista.org/",
+              "description": "3D plotting and mesh analysis."
+            },
+            {
+              "name": "pyproj",
+              "url": "https://pyproj4.github.io/pyproj/",
+              "description": "Coordinate reference systems and transformations."
+            },
+            {
+              "name": "xarray",
+              "url": "https://xarray.dev/",
+              "description": "Labeled N-dimensional arrays for climate and hydrology data."
+            },
+            {
+              "name": "Gmsh",
+              "url": "https://gmsh.info/",
+              "description": "Finite element mesh generator with a Python API."
+            },
+            {
+              "name": "Landlab",
+              "url": "https://landlab.csdms.io/",
+              "description": "Earth-surface process and landscape modeling."
+            }
+          ]
+        },
+        {
+          "title": "JavaScript",
+          "items": [
+            {
+              "name": "MDN JavaScript Guide",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+              "description": "Core JavaScript reference and learning material."
+            },
+            {
+              "name": "Leaflet",
+              "url": "https://leafletjs.com/",
+              "description": "Interactive web maps for GIS and infrastructure dashboards."
+            },
+            {
+              "name": "OpenLayers",
+              "url": "https://openlayers.org/",
+              "description": "Web mapping library for displaying and editing geospatial data."
+            },
+            {
+              "name": "D3.js",
+              "url": "https://d3js.org/",
+              "description": "Data visualization for engineering and monitoring dashboards."
+            },
+            {
+              "name": "Three.js",
+              "url": "https://threejs.org/",
+              "description": "3D graphics in the browser for geometry, visualization, and digital twins."
+            },
+            {
+              "name": "web-ifc",
+              "url": "https://github.com/ThatOpen/engine_web-ifc",
+              "description": "WebAssembly-powered library for reading and writing IFC files in browsers and Node.js."
+            },
+            {
+              "name": "CesiumJS",
+              "url": "https://cesium.com/platform/cesiumjs/",
+              "description": "3D geospatial visualization for terrain, cities, and infrastructure."
+            },
+            {
+              "name": "Turf.js",
+              "url": "https://turfjs.org/",
+              "description": "Browser and Node.js geospatial analysis."
+            },
+            {
+              "name": "deck.gl",
+              "url": "https://deck.gl/",
+              "description": "Large-scale geospatial visualization."
+            },
+            {
+              "name": "Plotly.js",
+              "url": "https://plotly.com/javascript/",
+              "description": "Interactive charts for calculations and engineering reports."
+            },
+            {
+              "name": "geotiff.js",
+              "url": "https://geotiffjs.github.io/geotiff.js/",
+              "description": "JavaScript library for reading GeoTIFF metadata and raster data in browsers and Node.js applications."
+            },
+            {
+              "name": "MapLibre GL JS",
+              "url": "https://maplibre.org/",
+              "description": "Open-source vector tile web maps."
+            }
+          ]
+        },
+        {
+          "title": "Julia",
+          "items": [
+            {
+              "name": "Julia Documentation",
+              "url": "https://docs.julialang.org/en/v1/",
+              "description": "Official language documentation for scientific and technical computing."
+            },
+            {
+              "name": "JuliaGeo",
+              "url": "https://juliageo.org/",
+              "description": "Geospatial packages for Julia."
+            },
+            {
+              "name": "GeoDataFrames.jl",
+              "url": "https://github.com/evetion/GeoDataFrames.jl",
+              "description": "Read and write vector geospatial data."
+            },
+            {
+              "name": "ArchGDAL.jl",
+              "url": "https://github.com/yeesian/ArchGDAL.jl",
+              "description": "GDAL bindings for raster and vector geospatial workflows."
+            },
+            {
+              "name": "JuMP",
+              "url": "https://jump.dev/JuMP.jl/stable/",
+              "description": "Mathematical optimization for operations research, network design, and planning problems."
+            },
+            {
+              "name": "DifferentialEquations.jl",
+              "url": "https://docs.sciml.ai/DiffEqDocs/stable/",
+              "description": "Numerical solvers for differential equations and simulation models."
+            },
+            {
+              "name": "Ferrite.jl",
+              "url": "https://ferrite-fem.github.io/Ferrite.jl/stable/",
+              "description": "General and performant Julia finite element toolbox for implementing custom engineering analyses."
+            }
+          ]
+        },
+        {
+          "title": "R",
+          "items": [
+            {
+              "name": "R for Data Science",
+              "url": "https://r4ds.hadley.nz/",
+              "description": "Practical guide for data import, cleaning, analysis, and visualization."
+            },
+            {
+              "name": "sf",
+              "url": "https://r-spatial.github.io/sf/",
+              "description": "Simple features for geospatial vector data."
+            },
+            {
+              "name": "terra",
+              "url": "https://rspatial.github.io/terra/",
+              "description": "Raster and vector spatial data analysis."
+            },
+            {
+              "name": "sp",
+              "url": "https://cran.r-project.org/package=sp",
+              "description": "Classes and methods for spatial data."
+            },
+            {
+              "name": "ggplot2",
+              "url": "https://ggplot2.tidyverse.org/",
+              "description": "Visualization for reports, monitoring, and exploratory analysis."
+            },
+            {
+              "name": "hydroGOF",
+              "url": "https://cran.r-project.org/package=hydroGOF",
+              "description": "Goodness-of-fit functions for hydrological model evaluation."
+            },
+            {
+              "name": "tidyhydat",
+              "url": "https://docs.ropensci.org/tidyhydat/articles/tidyhydat_an_introduction.html",
+              "description": "R interface for Environment and Climate Change Canada hydrometric data and reproducible water-data analysis."
+            },
+            {
+              "name": "dataRetrieval",
+              "url": "https://github.com/DOI-USGS/dataRetrieval",
+              "description": "Retrieve USGS and EPA hydrology and water quality data."
+            },
+            {
+              "name": "airGR",
+              "url": "https://cran.r-project.org/package=airGR",
+              "description": "Lumped rainfall-runoff hydrological models."
+            }
+          ]
+        },
+        {
+          "title": "C# & .NET",
+          "items": [
+            {
+              "name": "Microsoft C# Documentation",
+              "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+              "description": "Official C# language documentation."
+            },
+            {
+              "name": "NetTopologySuite",
+              "url": "https://nettopologysuite.github.io/NetTopologySuite/",
+              "description": "Geometry and spatial operations for .NET."
+            },
+            {
+              "name": "ProjNet",
+              "url": "https://github.com/NetTopologySuite/ProjNet4GeoAPI",
+              "description": "Coordinate system and projection transformations."
+            },
+            {
+              "name": "SharpMap",
+              "url": "https://github.com/SharpMap/SharpMap",
+              "description": "Mapping library for .NET applications."
+            },
+            {
+              "name": "DotSpatial",
+              "url": "https://github.com/DotSpatial/DotSpatial",
+              "description": "GIS library and desktop mapping components."
+            },
+            {
+              "name": "GeoJSON.Net",
+              "url": "https://github.com/GeoJSON-Net/GeoJSON.Net",
+              "description": "GeoJSON types and serialization for .NET."
+            },
+            {
+              "name": "SharpKml",
+              "url": "https://github.com/samcragg/sharpkml",
+              "description": "KML processing for geospatial data exchange."
+            },
+            {
+              "name": "xBIM Toolkit",
+              "url": "https://docs.xbim.net/",
+              "description": "Open-source .NET toolkit for reading, creating, validating, querying, and visualizing IFC building models."
+            }
+          ]
+        },
+        {
+          "title": "Rust",
+          "items": [
+            {
+              "name": "The Rust Book",
+              "url": "https://doc.rust-lang.org/book/",
+              "description": "Official Rust learning resource."
+            },
+            {
+              "name": "nalgebra",
+              "url": "https://www.nalgebra.rs/",
+              "description": "Linear algebra for engineering and scientific computing."
+            },
+            {
+              "name": "geo",
+              "url": "https://github.com/georust/geo",
+              "description": "Geospatial primitives, algorithms, and geometry operations."
+            },
+            {
+              "name": "geojson",
+              "url": "https://github.com/georust/geojson",
+              "description": "Read and write GeoJSON data."
+            },
+            {
+              "name": "proj",
+              "url": "https://github.com/georust/proj",
+              "description": "Coordinate projection bindings for Rust."
+            },
+            {
+              "name": "gdal",
+              "url": "https://github.com/georust/gdal",
+              "description": "Rust bindings for the GDAL geospatial raster and vector library."
+            },
+            {
+              "name": "polars",
+              "url": "https://pola.rs/",
+              "description": "Fast DataFrame library for data processing and analysis."
+            },
+            {
+              "name": "geoarrow-rs",
+              "url": "https://geoarrow.org/geoarrow-rs/",
+              "description": "Rust implementation of GeoArrow for efficient geospatial vector storage, interchange, and spatial processing."
+            },
+            {
+              "name": "ifc_rs",
+              "url": "https://github.com/MetabuildDev/ifc_rs",
+              "description": "Rust implementation of IFC types for reading, creating, and writing IFC building models."
+            },
+            {
+              "name": "IFC-Lite",
+              "url": "https://github.com/LTplus-AG/ifc-lite",
+              "description": "Open-source IFC toolkit with Rust parsing, geometry, and clash-detection crates, WebAssembly bindings, and WebGPU rendering."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
