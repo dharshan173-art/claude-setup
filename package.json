@@ -20,6 +20,9 @@
   },
   "homepage": "https://github.com/dharshan173-art/claude-setup#readme",
   "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
     "three": "^0.187.0"
   },
   "devDependencies": {
