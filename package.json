@@ -1,0 +1,23 @@
+{
+  "name": "claude-setup",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dharshan173-art/claude-setup.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dharshan173-art/claude-setup/issues"
+  },
+  "homepage": "https://github.com/dharshan173-art/claude-setup#readme",
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
