@@ -21,6 +21,7 @@
   "homepage": "https://github.com/dharshan173-art/claude-setup#readme",
   "dependencies": {
     "@excalidraw/excalidraw": "^0.18.1",
+    "d3": "^7.9.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "roughjs": "^4.6.6",
